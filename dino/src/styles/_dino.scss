@@ -1,0 +1,39 @@
+@use "./variables" as *;
+
+.player {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  bottom: 0;
+  left: 20px;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-size: cover;
+  image-rendering: pixelated;
+  z-index: 100;
+
+  animation-play-state: running;
+}
+
+.running1,
+.running2 {
+  // Пусто (переключаем картинки через JS background-image или классы)
+}
+
+.animate {
+  animation: jump 0.65s;
+}
+
+@keyframes jump {
+  0% {
+    bottom: 0;
+    animation-timing-function: ease-out;
+  }
+  50% {
+    bottom: 110px;
+    animation-timing-function: ease-in;
+  }
+  100% {
+    bottom: 0;
+  }
+}

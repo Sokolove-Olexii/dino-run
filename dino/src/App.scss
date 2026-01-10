@@ -1,0 +1,57 @@
+@use "./styles/variables" as *;
+@use "./styles/game-container";
+@use "./styles/road";
+@use "./styles/dino";
+@use "./styles/cactus";
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans:wght@400..700&display=swap");
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Pixelify Sans", sans-serif;
+  background: linear-gradient(to bottom, #87ceeb 0%, #f7f7f7 70%);
+  user-select: none;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.main-div_gamenames,
+.score {
+  text-align: right;
+  margin-right: 15px;
+  &_num {
+    color: $dark-color;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 12px;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.game {
+  --game-speed: 1;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  max-width: 800px;
+  height: 300px;
+  border-bottom: 2px solid $dark-color;
+  touch-action: manipulation;
+  margin: 0 auto;
+}
+
+.road {
+  animation-duration: calc(3s / var(--game-speed));
+}
+
+.block {
+  animation-duration: calc(3s / var(--game-speed));
+}

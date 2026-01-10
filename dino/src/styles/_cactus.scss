@@ -1,0 +1,28 @@
+@use "./variables" as *;
+
+.block {
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  image-rendering: pixelated;
+
+  width: 20px;
+  height: 30px;
+
+  position: absolute;
+  bottom: 0;
+  left: 100%;
+}
+
+.animate-block {
+  animation: block calc(1.5s / var(--game-speed, 1)) linear infinite;
+}
+
+@keyframes block {
+  0% {
+    left: 100%;
+  }
+  100% {
+    left: -50px;
+  }
+}

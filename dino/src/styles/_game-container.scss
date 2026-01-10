@@ -1,0 +1,12 @@
+@use "./variables" as *;
+
+.game {
+  width: 100%;
+  max-width: 800px;
+  height: $game-height;
+  border-bottom: 2px solid $dark-color;
+  position: relative;
+  overflow: hidden;
+  touch-action: manipulation;
+  margin: 0 auto;
+}
